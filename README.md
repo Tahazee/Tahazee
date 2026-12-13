@@ -2,7 +2,7 @@
 <p align="center">
   <img src="taha_typing.gif" alt="Hi, I'm Taha" width="100%" />
 </p>
-I'm a Computer Engineering student at **Bursa Uludağ University**.
+I'm a Computer Engineering student 
 
 
 ## What I Work On
