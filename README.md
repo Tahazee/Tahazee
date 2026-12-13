@@ -19,36 +19,47 @@ I primarily program in Python and C++, with experience in C#, SQL, PyTorch, Tens
 
 ## GitHub Statistics
 
-\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://gitshine.com/card/Tahazee](https://gitshine.com/card/Tahazee)"
-&#x20;   alt="GitHub Statistics Dashboard"
-&#x20;   width="90%"
-&#x20; />
-\</p>
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Tahazee&show_icons=true&theme=tokyonight&include_all_commits=true&rank_icon=github&hide_border=true"
+    alt="GitHub Statistics"
+    height="190"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tahazee&layout=donut&theme=tokyonight&hide_border=true&langs_count=8"
+    alt="Most Used Languages"
+    height="190"
+  />
+</p>
 
-##  Contribution Streak
+## Contribution Streak
 
-\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://streak-stats.demolab.com?user=Tahazee&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Tahazee\&theme=tokyonight\&hide_border=true)"
-&#x20;   alt="GitHub Contribution Streak"
-&#x20;   width="80%"
-&#x20; />
-\</p>
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=Tahazee&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+    width="80%"
+  />
+</p>
 
-##  GitHub Trophies
+## GitHub Trophies
 
-\<p align="center">   \<img     src="[https://gitshine.com/trophy/Tahazee](https://gitshine.com/trophy/Tahazee)"     alt="GitHub Trophies"     width="90%"   /> \</p>
+<p align="center">
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=Tahazee&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7"
+    alt="GitHub Trophies"
+    width="100%"
+  />
+</p>
 
-##  Most Used Languages
+## Contribution Activity
 
-\<p align="center">
-&#x20; \<img
-&#x20;   src="[https://gitshine.com/card/Tahazee?layout=languages](https://gitshine.com/card/Tahazee?layout=languages)"
-&#x20;   alt="Most Used Programming Languages"
-&#x20;   width="80%"
-&#x20; />
-\</p>
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Tahazee&theme=tokyo-night&hide_border=true"
+    alt="GitHub Contribution Activity Graph"
+    width="100%"
+  />
+</p>
 
 
