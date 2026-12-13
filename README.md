@@ -19,15 +19,18 @@ I primarily program in Python and C++, with experience in C#, SQL, PyTorch, Tens
 
 ## GitHub Statistics
 
-<table align="center">
-<tr>
-<td>
-<img src="https://ghstats.dev/api/card?username=Tahazee&theme=light&show_icons=true&show_ring=true&hide_border=true&hide=prs,week,trend,avg,active_day,grade" width="495"/>
-</td>
-<td>
-<img src="https://ghstats.dev/api/langs?username=Tahazee&theme=light&layout=donut" width="495"/>
-</td>
-</tr>
-</table>
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=Tahazee&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"
+    alt="Taha's GitHub Statistics"
+    height="180"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tahazee&layout=donut&theme=transparent&hide_border=true"
+    alt="Most Used Programming Languages"
+    height="180"
+  />
+</p>
 
 
