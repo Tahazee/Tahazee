@@ -1,7 +1,7 @@
 # Hi, I'm Taha
 
 <p align="center">
-  <img src="Tahazee/assets/github.gif" alt="Hi, I'm Taha" width="100%" />
+  <img src="taha_typing.gif" alt="Hi, I'm Taha" width="100%" />
 </p>
 
 I'm a Computer Engineering student at **Bursa Uludağ University**.
