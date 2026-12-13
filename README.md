@@ -19,18 +19,36 @@ I primarily program in Python and C++, with experience in C#, SQL, PyTorch, Tens
 
 ## GitHub Statistics
 
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://gitshine.com/card/Tahazee](https://gitshine.com/card/Tahazee)"
+&#x20;   alt="GitHub Statistics Dashboard"
+&#x20;   width="90%"
+&#x20; />
+\</p>
 
-<p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=Tahazee&show_icons=true&theme=transparent&hide_border=true&rank_icon=github"
-    alt="Taha's GitHub Statistics"
-    height="180"
-  />
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tahazee&layout=donut&theme=transparent&hide_border=true"
-    alt="Most Used Programming Languages"
-    height="180"
-  />
-</p>
+##  Contribution Streak
+
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://streak-stats.demolab.com?user=Tahazee&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Tahazee\&theme=tokyonight\&hide_border=true)"
+&#x20;   alt="GitHub Contribution Streak"
+&#x20;   width="80%"
+&#x20; />
+\</p>
+
+##  GitHub Trophies
+
+\<p align="center">   \<img     src="[https://gitshine.com/trophy/Tahazee](https://gitshine.com/trophy/Tahazee)"     alt="GitHub Trophies"     width="90%"   /> \</p>
+
+##  Most Used Languages
+
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://gitshine.com/card/Tahazee?layout=languages](https://gitshine.com/card/Tahazee?layout=languages)"
+&#x20;   alt="Most Used Programming Languages"
+&#x20;   width="80%"
+&#x20; />
+\</p>
 
 
