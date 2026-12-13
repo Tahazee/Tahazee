@@ -1,4 +1,4 @@
-# Hi, I'm Taha
+
 
 <p align="center">
   <img src="taha_typing.gif" alt="Hi, I'm Taha" width="100%" />
