@@ -27,30 +27,29 @@ Exploring AI applications, vision-language models, intelligent perception, visua
 I enjoy participating in hackathons, collaborating with others, turning ideas into working prototypes, and developing projects that combine software, AI, and hardware.<br>
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="CUDA">
 
-## GitHub Statistics
+
 
 <p align="center">
   <img
-    src="https://github-statspro.vercel.app/api/stats/Tahazee?theme=default&design=modern"
-    alt="Stats Card"
+    src="https://github-statspro.vercel.app/api/stats/Tahazee?theme=neon_pulse&design=modern"
+    alt="GitHub Stats"
+    height="180"
   />
-</p>
-
-## Contribution Streak
-<p align="center">
+  &nbsp;&nbsp;
   <img
-    src="https://github-statspro.vercel.app/api/streak/Tahazee?theme=default"
-    alt="Streak Card"
+    src="https://github-statspro.vercel.app/api/streak/Tahazee?theme=neon_pulse"
+    alt="GitHub Streak"
+    height="180"
   />
-</p>
-
-
-## Skills
-
+  &nbsp;&nbsp;
 <p align="center">
   <img
-    src="https://github-statspro.vercel.app/api/languages/Tahazee?theme=default&layout=pie"
+    src="https://github-statspro.vercel.app/api/languages/Tahazee?theme=neon_pulse&layout=default"
     alt="Languages Card"
   />
 </p>
+</p>
+
+
+
 
