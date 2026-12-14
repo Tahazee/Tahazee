@@ -31,20 +31,20 @@ I enjoy participating in hackathons, collaborating with others, turning ideas in
 
 <p align="center">
   <img
-    src="https://github-statspro.vercel.app/api/stats/Tahazee?theme=neon_pulse&design=modern"
+    src="https://github-statspro.vercel.app/api/stats/Tahazee?theme=default&design=modern"
     alt="GitHub Stats"
     height="180"
   />
   &nbsp;&nbsp;
   <img
-    src="https://github-statspro.vercel.app/api/streak/Tahazee?theme=neon_pulse"
+    src="https://github-statspro.vercel.app/api/streak/Tahazee?theme=default"
     alt="GitHub Streak"
     height="180"
   />
   &nbsp;&nbsp;
 <p align="center">
   <img
-    src="https://github-statspro.vercel.app/api/languages/Tahazee?theme=neon_pulse&layout=default"
+    src="https://github-statspro.vercel.app/api/languages/Tahazee?theme=default&layout=default"
     alt="Languages Card"
   />
 </p>
